@@ -1,0 +1,8 @@
+# Cloudflare Pages project config.
+# Used only if you ever deploy with Wrangler (`npx wrangler pages deploy dist`).
+# For the GitHub-connected dashboard flow, set Build command / Output directory in
+# the dashboard as described in README-CLOUDFLARE-FA.md — the app name below must
+# then match the Pages project name you create there.
+name = "farhanglex-farhanggram"
+pages_build_output_dir = "dist"
+compatibility_date = "2025-01-01"

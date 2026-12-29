@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0b5d45">
+  <meta name="description" content="FarhangLex (فرهنگ‌لکس) و FarhangGram (فرهنگ‌گرام) — نسخه وب">
+  <link rel="icon" type="image/png" href="icons/farhanglex.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <title>فرهنگ‌لکس و فرهنگ‌گرام | Farhang</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+      min-height: 100vh;
+      background:
+        radial-gradient(700px 420px at 85% -10%, rgba(52,199,141,.35), transparent 60%),
+        radial-gradient(600px 400px at 5% 110%, rgba(11,93,69,.45), transparent 60%),
+        linear-gradient(160deg, #063d2e 0%, #0b5d45 55%, #083f31 100%);
+      color: #f2fbf7;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 40px 20px 32px; text-align: center;
+    }
+    .crest { font-size: 15px; letter-spacing: .35em; opacity: .75; margin-bottom: 10px; direction: ltr; }
+    h1 { font-size: clamp(26px, 6vw, 42px); font-weight: 800; line-height: 1.35; }
+    .subtitle { margin-top: 8px; opacity: .85; font-size: clamp(14px, 3.5vw, 17px); line-height: 1.9; }
+    .apps {
+      margin-top: 42px; display: flex; gap: clamp(18px, 5vw, 44px);
+      flex-wrap: wrap; justify-content: center;
+    }
+    .app-card {
+      width: 196px; text-decoration: none; color: inherit;
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.18);
+      border-radius: 26px; padding: 26px 16px 20px;
+      backdrop-filter: blur(6px);
+      transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .app-card:hover, .app-card:focus-visible {
+      transform: translateY(-6px) scale(1.02);
+      background: rgba(255,255,255,.15);
+      box-shadow: 0 18px 40px rgba(0,0,0,.35);
+      outline: none;
+    }
+    .app-card:active { transform: scale(.98); }
+    .app-card img {
+      width: 104px; height: 104px; border-radius: 26px; display: block; margin: 0 auto 16px;
+      box-shadow: 0 10px 24px rgba(0,0,0,.4);
+    }
+    .app-card h2 { font-size: 21px; font-weight: 800; margin-bottom: 4px; }
+    .app-card .en { font-size: 13px; opacity: .75; direction: ltr; letter-spacing: .02em; }
+    .app-card .desc { font-size: 13.5px; opacity: .9; line-height: 1.9; margin-top: 10px; min-height: 52px; }
+    .enter {
+      display: inline-block; margin-top: 14px; padding: 8px 22px; border-radius: 999px;
+      background: #f4c542; color: #3d2c00; font-size: 14px; font-weight: 800;
+    }
+    footer { margin-top: 44px; font-size: 12.5px; opacity: .65; line-height: 2; }
+    @media (prefers-color-scheme: light) {
+      body { color: #0c2f24; background:
+        radial-gradient(700px 420px at 85% -10%, rgba(52,199,141,.22), transparent 60%),
+        linear-gradient(160deg, #e9f7f0, #d7efe3 55%, #cde9da); }
+      .app-card { background: rgba(255,255,255,.65); border-color: rgba(11,93,69,.18); }
+      .app-card:hover, .app-card:focus-visible { background: #ffffff; }
+    }
+  </style>
+</head>
+<body>
+  <div class="crest">FARHANG</div>
+  <h1>کدوم برنامه؟ 📚</h1>
+  <p class="subtitle">روی آیکن هر برنامه بزن تا وارد صفحه‌اش بشی</p>
+
+  <main class="apps">
+    <a class="app-card" href="lex/" aria-label="ورود به فرهنگ‌لکس">
+      <img src="icons/farhanglex.png" alt="آیکن فرهنگ‌لکس" width="104" height="104">
+      <h2>فرهنگ‌لکس</h2>
+      <div class="en">FarhangLex · v4.2.1</div>
+      <p class="desc">یادگیری واژگان زبان با لایتنر، صوت و تصویر</p>
+      <span class="enter">ورود</span>
+    </a>
+
+    <a class="app-card" href="gram/" aria-label="ورود به فرهنگ‌گرام">
+      <img src="icons/farhanggram.png" alt="آیکن فرهنگ‌گرام" width="104" height="104">
+      <h2>فرهنگ‌گرام</h2>
+      <div class="en">FarhangGram · v2.18.0</div>
+      <p class="desc">گرامر زبان، قدم‌به‌قدم و بدون استرس</p>
+      <span class="enter">ورود</span>
+    </a>
+  </main>
+
+  <footer>نسخه وب — پیشرفت شما در همین مرورگر (localStorage) ذخیره می‌شود</footer>
+</body>
+</html>
